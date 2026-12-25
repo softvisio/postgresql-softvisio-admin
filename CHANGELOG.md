@@ -1,5 +1,13 @@
 # Changelog
 
+### v1.8.1 (2026-12-25)
+
+**Other changes**:
+
+- build(release): release 1.7.2 (● [f8d7e99](https://github.com/softvisio/postgresql-softvisio-admin/commit/f8d7e99); 👬 zdm)
+
+Compare with the previous release: [v1.8.0...v1.8.1](https://github.com/softvisio/postgresql-softvisio-admin/compare/v1.8.0...v1.8.1)
+
 ### v1.8.0 (2026-11-13)
 
 **New features:**
